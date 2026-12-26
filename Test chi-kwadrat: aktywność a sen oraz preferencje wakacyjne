@@ -1,0 +1,8 @@
+Test chi-kwadrat: aktywność a sen oraz preferencje wakacyjne
+
+Projekt obejmuje test niezależności i test zgodności chi-kwadrat wraz z hipotezami, wnioskami i wizualizacjami. Dane są generowane losowo w kodzie, więc wyniki nie opisują rzeczywistej populacji.
+W pierwszym zadaniu przeanalizowano 250 obserwacji dotyczących poziomu aktywności fizycznej i subiektywnej jakości snu. Nie znaleziono podstaw do odrzucenia hipotezy o braku zależności.
+W drugim zadaniu porównano wybory 500 osób (Morze, Góry, Mazury, Zagranica) z rozkładem 30%, 30%, 20% i 20%. Hipotezę o zgodności z tym rozkładem odrzucono.
+Do uruchomienia potrzebne są pakiety ggplot2 i vcd. Ziarno losowe ustawiono przez set.seed(123), co pozwala odtworzyć wyniki.
+Przed publikacją popraw w kodzie trzy rzeczy. Zdanie, że hipoteza zerowa „była prawidłowa”, zamień na „brak podstaw do jej odrzucenia”.
+W wykresie mozaikowym szerokość kolumny oznacza liczebność całej grupy aktywności, wysokość części udział jakości snu w tej grupie, a pole udział w całej próbie. Usuń też print(wykres2), bo wypisze tylko NULL.
